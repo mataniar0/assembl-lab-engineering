@@ -1,0 +1,21 @@
+{
+  "failures": [],
+  "svgA": {
+    "ids": 28,
+    "maxErr": 0.000009443489432214847,
+    "gap": 2.999999999999943,
+    "edge": 5
+  },
+  "svgB": {
+    "ids": 28,
+    "maxErr": 0.000009443489432214847,
+    "gap": 2.999999999999943,
+    "edge": 5
+  },
+  "atlasIds": 80,
+  "atlasFaces": 172,
+  "bomRows": 80,
+  "svgCheck": "tag balance + coordinate/ID readback, no visual browser rendering",
+  "classificationCorrectionCycles": 1,
+  "geometryCorrections": 0
+}
