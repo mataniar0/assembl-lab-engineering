@@ -1,0 +1,3352 @@
+{
+  "rows": [
+    {
+      "id": "A01_LEG1_NEG_P1",
+      "entity": 317,
+      "group": "A01_LEG1_NEG",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000063466,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.687272626644699e-12,
+        0.26637319999984266
+      ],
+      "translationMagnitude": 0.26637319999984266,
+      "vertexResidual": 6.645806435750067e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999992133,
+      "outerLowerArea": 17472.944870001207,
+      "outerUpperArea": 17472.94487000106,
+      "outerSymmetricDifferenceArea": 57.86675353319879,
+      "netFaceAreaDifference": -1.5279510989785194e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475533222,
+          "faces": [
+            319,
+            421,
+            483,
+            514,
+            607,
+            638,
+            731,
+            762,
+            855,
+            886
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000042263,
+          "faces": [
+            359,
+            390,
+            452,
+            545,
+            576,
+            669,
+            700,
+            793,
+            824,
+            917
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG1_NEG_P2",
+      "entity": 1014,
+      "group": "A01_LEG1_NEG",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000067558,
+      "outerVertices": 20,
+      "outerTranslation": [
+        2.3298696305573683e-12,
+        0.26637319999998343
+      ],
+      "translationMagnitude": 0.26637319999998343,
+      "vertexResidual": 6.143116499067312e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999999172,
+      "outerLowerArea": 17472.94487000106,
+      "outerUpperArea": 17472.9448700047,
+      "outerSymmetricDifferenceArea": 57.86675352934253,
+      "netFaceAreaDifference": 3.6307028494775295e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475535029,
+          "faces": [
+            1016,
+            1118,
+            1180,
+            1211,
+            1304,
+            1335,
+            1428,
+            1459,
+            1552,
+            1583
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000044989,
+          "faces": [
+            1056,
+            1087,
+            1149,
+            1242,
+            1273,
+            1366,
+            1397,
+            1490,
+            1521,
+            1614
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG1_POS_P1",
+      "entity": 1711,
+      "group": "A01_LEG1_POS",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000067601,
+      "outerVertices": 20,
+      "outerTranslation": [
+        1.1937117960769683e-12,
+        0.2663732000000618
+      ],
+      "translationMagnitude": 0.2663732000000618,
+      "vertexResidual": 6.047027146871253e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331866000000309,
+      "outerLowerArea": 17472.94487000254,
+      "outerUpperArea": 17472.944870005027,
+      "outerSymmetricDifferenceArea": 57.866753530252026,
+      "netFaceAreaDifference": 2.4920154828578234e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755350477,
+          "faces": [
+            1713,
+            1815,
+            1877,
+            1908,
+            2001,
+            2032,
+            2125,
+            2156,
+            2249,
+            2280
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000045017,
+          "faces": [
+            1753,
+            1784,
+            1846,
+            1939,
+            1970,
+            2063,
+            2094,
+            2187,
+            2218,
+            2311
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG1_POS_P2",
+      "entity": 2408,
+      "group": "A01_LEG1_POS",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000061377,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.609823468446848e-12,
+        0.2663731999998412
+      ],
+      "translationMagnitude": 0.2663731999998412,
+      "vertexResidual": 6.428194959985695e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331865999999206,
+      "outerLowerArea": 17472.94487000241,
+      "outerUpperArea": 17472.944870002546,
+      "outerSymmetricDifferenceArea": 57.86675353314786,
+      "netFaceAreaDifference": 169.1237611610668,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755322995,
+          "faces": [
+            2410,
+            2904,
+            2938,
+            2972,
+            2989,
+            3040,
+            3057,
+            3108,
+            3125,
+            3176,
+            3219,
+            3267,
+            3315,
+            3339,
+            3411,
+            3435
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000040872,
+          "faces": [
+            2870,
+            2887,
+            2921,
+            2955,
+            3006,
+            3023,
+            3074,
+            3091,
+            3142,
+            3159,
+            3188,
+            3243,
+            3284,
+            3363,
+            3380,
+            3459
+          ]
+        }
+      ],
+      "pockets": [
+        {
+          "floorEntity": 3500,
+          "depth": 2.245027531311166,
+          "backing": 1.7549724687502106,
+          "openingArea": 56.374587053855066,
+          "floorArea": 56.37458705353674,
+          "openingBounds": [
+            12.799669850045262,
+            4.509966964294307
+          ],
+          "edgeLengths": [
+            4.519911950247951,
+            4.519911950247952,
+            12.500000000048303,
+            12.500000000048317
+          ],
+          "floorShift": [
+            -1.3429257705865894e-11,
+            0.149503791897871
+          ],
+          "floorShiftLength": 0.149503791897871,
+          "throughOpeningExtraVolumeApprox": 98.93584821667768
+        },
+        {
+          "floorEntity": 3488,
+          "depth": 2.245027531338337,
+          "backing": 1.7549724687230395,
+          "openingArea": 56.374587053538335,
+          "floorArea": 56.37458705353811,
+          "openingBounds": [
+            12.79966984997455,
+            4.509966964292616
+          ],
+          "edgeLengths": [
+            4.519911950247965,
+            4.519911950247965,
+            12.49999999997759,
+            12.499999999977604
+          ],
+          "floorShift": [
+            2.192379611187789e-11,
+            0.1495037919002158
+          ],
+          "floorShiftLength": 0.1495037919002158,
+          "throughOpeningExtraVolumeApprox": 98.93584821459007
+        },
+        {
+          "floorEntity": 3476,
+          "depth": 2.2450275312839807,
+          "backing": 1.754972468777396,
+          "openingArea": 56.37458705353765,
+          "floorArea": 56.374587053855066,
+          "openingBounds": [
+            12.799669849974535,
+            4.509966964292687
+          ],
+          "edgeLengths": [
+            4.519911950248007,
+            4.519911950248008,
+            12.499999999977575,
+            12.49999999997759
+          ],
+          "floorShift": [
+            -1.3425704992187093e-11,
+            0.14950379189785679
+          ],
+          "floorShiftLength": 0.14950379189785679,
+          "throughOpeningExtraVolumeApprox": 98.9358482176532
+        }
+      ]
+    },
+    {
+      "id": "A01_LEG2_NEG_P1",
+      "entity": 3531,
+      "group": "A01_LEG2_NEG",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000010999,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.1529444893531036e-13,
+        0.26637320000001263
+      ],
+      "translationMagnitude": 0.26637320000001263,
+      "vertexResidual": 7.279310543257561e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000000632,
+      "outerLowerArea": 17472.94487000249,
+      "outerUpperArea": 17472.944870002655,
+      "outerSymmetricDifferenceArea": 57.86675353134342,
+      "netFaceAreaDifference": 1.6370904631912708e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755100573,
+          "faces": [
+            3533,
+            3635,
+            3697,
+            3728,
+            3821,
+            3852,
+            3945,
+            3976,
+            4069,
+            4100
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000007324,
+          "faces": [
+            3573,
+            3604,
+            3666,
+            3759,
+            3790,
+            3883,
+            3914,
+            4007,
+            4038,
+            4131
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG2_NEG_P2",
+      "entity": 4228,
+      "group": "A01_LEG2_NEG",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000008612,
+      "outerVertices": 20,
+      "outerTranslation": [
+        1.6271428648906294e-12,
+        0.26637319999994125
+      ],
+      "translationMagnitude": 0.26637319999994125,
+      "vertexResidual": 5.467646135826903e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999997062,
+      "outerLowerArea": 17472.94487000265,
+      "outerUpperArea": 17472.9448700036,
+      "outerSymmetricDifferenceArea": 57.8667535298373,
+      "netFaceAreaDifference": 9.422365110367537e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755090033,
+          "faces": [
+            4230,
+            4332,
+            4394,
+            4425,
+            4518,
+            4549,
+            4642,
+            4673,
+            4766,
+            4797
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000005734,
+          "faces": [
+            4270,
+            4301,
+            4363,
+            4456,
+            4487,
+            4580,
+            4611,
+            4704,
+            4735,
+            4828
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG2_POS_P1",
+      "entity": 4925,
+      "group": "A01_LEG2_POS",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.00000000000675,
+      "outerVertices": 20,
+      "outerTranslation": [
+        1.3713474800169934e-13,
+        0.26637319999999265
+      ],
+      "translationMagnitude": 0.26637319999999265,
+      "vertexResidual": 4.8191366392825416e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999999632,
+      "outerLowerArea": 17472.94487000385,
+      "outerUpperArea": 17472.944870003943,
+      "outerSymmetricDifferenceArea": 57.86675353103783,
+      "netFaceAreaDifference": 9.458744898438454e-11,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755081813,
+          "faces": [
+            4927,
+            5029,
+            5091,
+            5122,
+            5215,
+            5246,
+            5339,
+            5370,
+            5463,
+            5494
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000044945,
+          "faces": [
+            4967,
+            4998,
+            5060,
+            5153,
+            5184,
+            5277,
+            5308,
+            5401,
+            5432,
+            5525
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG2_POS_P2",
+      "entity": 5622,
+      "group": "A01_LEG2_POS",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000006764,
+      "outerVertices": 20,
+      "outerTranslation": [
+        2.1245227799226995e-13,
+        0.26637320000003684
+      ],
+      "translationMagnitude": 0.26637320000003684,
+      "vertexResidual": 4.741180571381304e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000001842,
+      "outerLowerArea": 17472.94487000368,
+      "outerUpperArea": 17472.944870003845,
+      "outerSymmetricDifferenceArea": 57.866753530994174,
+      "netFaceAreaDifference": 169.1237611610777,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755081876,
+          "faces": [
+            5624,
+            6118,
+            6152,
+            6186,
+            6203,
+            6254,
+            6271,
+            6322,
+            6339,
+            6390,
+            6433,
+            6481,
+            6529,
+            6553,
+            6625,
+            6649
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000004504,
+          "faces": [
+            6084,
+            6101,
+            6135,
+            6169,
+            6220,
+            6237,
+            6288,
+            6305,
+            6356,
+            6373,
+            6402,
+            6457,
+            6498,
+            6577,
+            6594,
+            6673
+          ]
+        }
+      ],
+      "pockets": [
+        {
+          "floorEntity": 6690,
+          "depth": 2.2450275312808827,
+          "backing": 1.7549724687258816,
+          "openingArea": 56.37458705365316,
+          "floorArea": 56.37458705365316,
+          "openingBounds": [
+            12.799669850002815,
+            4.509966964291607
+          ],
+          "edgeLengths": [
+            4.519911950248008,
+            4.519911950248928,
+            12.49999999999882,
+            12.500000000005855
+          ],
+          "floorShift": [
+            7.176481631177012e-13,
+            0.1495037918987947
+          ],
+          "floorShiftLength": 0.1495037918987947,
+          "throughOpeningExtraVolumeApprox": 98.9358482149518
+        },
+        {
+          "floorEntity": 6702,
+          "depth": 2.2450275312858423,
+          "backing": 1.754972468720922,
+          "openingArea": 56.374587053633604,
+          "floorArea": 56.37458705363315,
+          "openingBounds": [
+            12.799669849995752,
+            4.509966964291195
+          ],
+          "edgeLengths": [
+            4.519911950247965,
+            4.519911950247966,
+            12.499999999998778,
+            12.499999999998806
+          ],
+          "floorShift": [
+            7.140954494389007e-13,
+            0.14950379189880536
+          ],
+          "floorShiftLength": 0.14950379189880536,
+          "throughOpeningExtraVolumeApprox": 98.9358482146379
+        },
+        {
+          "floorEntity": 6714,
+          "depth": 2.2450275312868797,
+          "backing": 1.7549724687198847,
+          "openingArea": 56.37458705363315,
+          "floorArea": 56.37458705363406,
+          "openingBounds": [
+            12.799669849995738,
+            4.509966964291209
+          ],
+          "edgeLengths": [
+            4.519911950247951,
+            4.519911950247979,
+            12.499999999998778,
+            12.499999999998792
+          ],
+          "floorShift": [
+            6.998845947236987e-13,
+            0.1495037918988089
+          ],
+          "floorShiftLength": 0.1495037918988089,
+          "throughOpeningExtraVolumeApprox": 98.93584821457861
+        }
+      ]
+    },
+    {
+      "id": "A01_LEG3_NEG_P1",
+      "entity": 6745,
+      "group": "A01_LEG3_NEG",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000006082,
+      "outerVertices": 20,
+      "outerTranslation": [
+        1.3855583347321954e-13,
+        0.266373199999987
+      ],
+      "translationMagnitude": 0.266373199999987,
+      "vertexResidual": 4.832280373156007e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331865999999935,
+      "outerLowerArea": 17472.94487000368,
+      "outerUpperArea": 17472.944870004132,
+      "outerSymmetricDifferenceArea": 57.86675353103783,
+      "netFaceAreaDifference": 4.6202330850064754e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755078864,
+          "faces": [
+            6747,
+            6849,
+            6911,
+            6942,
+            7035,
+            7066,
+            7159,
+            7190,
+            7283,
+            7314
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000040493,
+          "faces": [
+            6787,
+            6818,
+            6880,
+            6973,
+            7004,
+            7097,
+            7128,
+            7221,
+            7252,
+            7345
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG3_NEG_P2",
+      "entity": 7442,
+      "group": "A01_LEG3_NEG",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000006736,
+      "outerVertices": 20,
+      "outerTranslation": [
+        2.1600499167107045e-13,
+        0.2663732000000352
+      ],
+      "translationMagnitude": 0.2663732000000352,
+      "vertexResidual": 4.737729349689467e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331866000000176,
+      "outerLowerArea": 17472.944870004132,
+      "outerUpperArea": 17472.944870003947,
+      "outerSymmetricDifferenceArea": 57.866753530972346,
+      "netFaceAreaDifference": -1.8189894035458565e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475508175,
+          "faces": [
+            7444,
+            7546,
+            7608,
+            7639,
+            7732,
+            7763,
+            7856,
+            7887,
+            7980,
+            8011
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000004485,
+          "faces": [
+            7484,
+            7515,
+            7577,
+            7670,
+            7701,
+            7794,
+            7825,
+            7918,
+            7949,
+            8042
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG3_POS_P1",
+      "entity": 8139,
+      "group": "A01_LEG3_POS",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.0000000000101466,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.1529444893531036e-13,
+        0.26637320000001047
+      ],
+      "translationMagnitude": 0.26637320000001047,
+      "vertexResidual": 7.293558918211353e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000000523,
+      "outerLowerArea": 17472.94487000237,
+      "outerUpperArea": 17472.94487000275,
+      "outerSymmetricDifferenceArea": 57.86675353132159,
+      "netFaceAreaDifference": 3.710738383233547e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475509681,
+          "faces": [
+            8141,
+            8243,
+            8305,
+            8336,
+            8429,
+            8460,
+            8553,
+            8584,
+            8677,
+            8708
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000006756,
+          "faces": [
+            8181,
+            8212,
+            8274,
+            8367,
+            8398,
+            8491,
+            8522,
+            8615,
+            8646,
+            8739
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG3_POS_P2",
+      "entity": 8836,
+      "group": "A01_LEG3_POS",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000008868,
+      "outerVertices": 20,
+      "outerTranslation": [
+        1.6264323221548694e-12,
+        0.26637319999994713
+      ],
+      "translationMagnitude": 0.26637319999994713,
+      "vertexResidual": 5.454199052397133e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999997357,
+      "outerLowerArea": 17472.94487000334,
+      "outerUpperArea": 17472.94487000236,
+      "outerSymmetricDifferenceArea": 57.86675352984457,
+      "netFaceAreaDifference": 169.12376115992447,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755091164,
+          "faces": [
+            8838,
+            9332,
+            9366,
+            9400,
+            9417,
+            9468,
+            9485,
+            9536,
+            9553,
+            9604,
+            9647,
+            9695,
+            9743,
+            9767,
+            9839,
+            9863
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000059045,
+          "faces": [
+            9298,
+            9315,
+            9349,
+            9383,
+            9434,
+            9451,
+            9502,
+            9519,
+            9570,
+            9587,
+            9616,
+            9671,
+            9712,
+            9791,
+            9808,
+            9887
+          ]
+        }
+      ],
+      "pockets": [
+        {
+          "floorEntity": 9904,
+          "depth": 2.2450275312815933,
+          "backing": 1.7549724687272743,
+          "openingArea": 56.374587053643154,
+          "floorArea": 56.37458705364679,
+          "openingBounds": [
+            12.799669850000697,
+            4.509966964291664
+          ],
+          "edgeLengths": [
+            4.519911950248008,
+            4.519911950248929,
+            12.499999999996689,
+            12.500000000003737
+          ],
+          "floorShift": [
+            3.588240815588506e-13,
+            0.14950379189883733
+          ],
+          "floorShiftLength": 0.14950379189883733,
+          "throughOpeningExtraVolumeApprox": 98.93584821501277
+        },
+        {
+          "floorEntity": 9916,
+          "depth": 2.245027531286553,
+          "backing": 1.7549724687223147,
+          "openingArea": 56.37458705362428,
+          "floorArea": 56.37458705362678,
+          "openingBounds": [
+            12.79966984999362,
+            4.509966964291152
+          ],
+          "edgeLengths": [
+            4.519911950247952,
+            4.519911950247965,
+            12.49999999999666,
+            12.499999999996675
+          ],
+          "floorShift": [
+            3.552713678800501e-13,
+            0.14950379189883023
+          ],
+          "floorShiftLength": 0.14950379189883023,
+          "throughOpeningExtraVolumeApprox": 98.93584821470004
+        },
+        {
+          "floorEntity": 9928,
+          "depth": 2.2450275312875903,
+          "backing": 1.7549724687212773,
+          "openingArea": 56.3745870536236,
+          "floorArea": 56.37458705362815,
+          "openingBounds": [
+            12.79966984999362,
+            4.509966964291152
+          ],
+          "edgeLengths": [
+            4.519911950247951,
+            4.519911950247979,
+            12.49999999999666,
+            12.499999999996675
+          ],
+          "floorShift": [
+            3.446132268436486e-13,
+            0.14950379189883023
+          ],
+          "floorShiftLength": 0.14950379189883023,
+          "throughOpeningExtraVolumeApprox": 98.93584821464037
+        }
+      ]
+    },
+    {
+      "id": "A01_LEG4_NEG_P1",
+      "entity": 9959,
+      "group": "A01_LEG4_NEG",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000060652,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.333422344236169e-12,
+        0.2663731999998248
+      ],
+      "translationMagnitude": 0.2663731999998248,
+      "vertexResidual": 6.400349316531382e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331865999999124,
+      "outerLowerArea": 17472.944870002404,
+      "outerUpperArea": 17472.944870002542,
+      "outerSymmetricDifferenceArea": 57.86675353292958,
+      "netFaceAreaDifference": 1.382431946694851e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755319797,
+          "faces": [
+            9961,
+            10063,
+            10125,
+            10156,
+            10249,
+            10280,
+            10373,
+            10404,
+            10497,
+            10528
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000040389,
+          "faces": [
+            10001,
+            10032,
+            10094,
+            10187,
+            10218,
+            10311,
+            10342,
+            10435,
+            10466,
+            10559
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG4_NEG_P2",
+      "entity": 10656,
+      "group": "A01_LEG4_NEG",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000067558,
+      "outerVertices": 20,
+      "outerTranslation": [
+        9.187317573378096e-13,
+        0.26637320000008025
+      ],
+      "translationMagnitude": 0.26637320000008025,
+      "vertexResidual": 6.002403755737792e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000004012,
+      "outerLowerArea": 17472.94487000254,
+      "outerUpperArea": 17472.94487000504,
+      "outerSymmetricDifferenceArea": 57.86675353048486,
+      "netFaceAreaDifference": 2.4883775040507317e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475535029,
+          "faces": [
+            10658,
+            10760,
+            10822,
+            10853,
+            10946,
+            10977,
+            11070,
+            11101,
+            11194,
+            11225
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000044989,
+          "faces": [
+            10698,
+            10729,
+            10791,
+            10884,
+            10915,
+            11008,
+            11039,
+            11132,
+            11163,
+            11256
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG4_POS_P1",
+      "entity": 11353,
+      "group": "A01_LEG4_POS",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000071836,
+      "outerVertices": 20,
+      "outerTranslation": [
+        8.398615136684384e-13,
+        0.26637320000009035
+      ],
+      "translationMagnitude": 0.26637320000009035,
+      "vertexResidual": 6.010205698799617e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000004517,
+      "outerLowerArea": 17472.944870001065,
+      "outerUpperArea": 17472.944870003837,
+      "outerSymmetricDifferenceArea": 57.866753530543065,
+      "netFaceAreaDifference": 2.7721398510038853e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755369177,
+          "faces": [
+            11355,
+            11457,
+            11519,
+            11550,
+            11643,
+            11674,
+            11767,
+            11798,
+            11891,
+            11922
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000047837,
+          "faces": [
+            11395,
+            11426,
+            11488,
+            11581,
+            11612,
+            11705,
+            11736,
+            11829,
+            11860,
+            11953
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A01_LEG4_POS_P2",
+      "entity": 12050,
+      "group": "A01_LEG4_POS",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000062784,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -1.1958434242842487e-12,
+        0.2663731999997444
+      ],
+      "translationMagnitude": 0.2663731999997444,
+      "vertexResidual": 6.497912743793329e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331865999998722,
+      "outerLowerArea": 17472.94487000207,
+      "outerUpperArea": 17472.944870001065,
+      "outerSymmetricDifferenceArea": 57.86675353199098,
+      "netFaceAreaDifference": 169.12376115990264,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475532921,
+          "faces": [
+            12052,
+            12546,
+            12580,
+            12614,
+            12631,
+            12682,
+            12699,
+            12750,
+            12767,
+            12818,
+            12861,
+            12909,
+            12957,
+            12981,
+            13053,
+            13077
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000041809,
+          "faces": [
+            12512,
+            12529,
+            12563,
+            12597,
+            12648,
+            12665,
+            12716,
+            12733,
+            12784,
+            12801,
+            12830,
+            12885,
+            12926,
+            13005,
+            13022,
+            13101
+          ]
+        }
+      ],
+      "pockets": [
+        {
+          "floorEntity": 13142,
+          "depth": 2.2450275313118624,
+          "backing": 1.7549724687509212,
+          "openingArea": 56.37458705384597,
+          "floorArea": 56.374587053532196,
+          "openingBounds": [
+            12.799669850043145,
+            4.509966964294449
+          ],
+          "edgeLengths": [
+            4.519911950247952,
+            4.519911950247979,
+            12.500000000046185,
+            12.500000000046185
+          ],
+          "floorShift": [
+            -1.3788081787424744e-11,
+            0.1495037918978852
+          ],
+          "floorShiftLength": 0.1495037918978852,
+          "throughOpeningExtraVolumeApprox": 98.93584821670179
+        },
+        {
+          "floorEntity": 13118,
+          "depth": 2.245027531284677,
+          "backing": 1.7549724687781065,
+          "openingArea": 56.37458705352947,
+          "floorArea": 56.37458705384961,
+          "openingBounds": [
+            12.799669849972418,
+            4.509966964292516
+          ],
+          "edgeLengths": [
+            4.519911950248007,
+            4.519911950248008,
+            12.499999999975458,
+            12.499999999975472
+          ],
+          "floorShift": [
+            -1.3780976360067143e-11,
+            0.14950379189789942
+          ],
+          "floorShiftLength": 0.14950379189789942,
+          "throughOpeningExtraVolumeApprox": 98.9358482176789
+        },
+        {
+          "floorEntity": 13130,
+          "depth": 2.2450275313390335,
+          "backing": 1.75497246872375,
+          "openingArea": 56.374587053527875,
+          "floorArea": 56.37458705353174,
+          "openingBounds": [
+            12.799669849972418,
+            4.509966964292474
+          ],
+          "edgeLengths": [
+            4.519911950247965,
+            4.519911950247965,
+            12.499999999975458,
+            12.499999999975472
+          ],
+          "floorShift": [
+            2.156141931664024e-11,
+            0.1495037919002371
+          ],
+          "floorShiftLength": 0.1495037919002371,
+          "throughOpeningExtraVolumeApprox": 98.93584821461177
+        }
+      ]
+    },
+    {
+      "id": "A02_LEG1_NEG_P1",
+      "entity": 13173,
+      "group": "A02_LEG1_NEG",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000060652,
+      "outerVertices": 20,
+      "outerTranslation": [
+        2.26734186981048e-12,
+        0.26637319999981973
+      ],
+      "translationMagnitude": 0.26637319999981973,
+      "vertexResidual": 6.393788531964918e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999990987,
+      "outerLowerArea": 16187.268495471015,
+      "outerUpperArea": 16187.268495471162,
+      "outerSymmetricDifferenceArea": 49.32393161523214,
+      "netFaceAreaDifference": 1.4733814168721437e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755319797,
+          "faces": [
+            13175,
+            13246,
+            13339,
+            13370,
+            13463,
+            13494,
+            13587,
+            13618,
+            13711,
+            13742
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000040389,
+          "faces": [
+            13215,
+            13277,
+            13308,
+            13401,
+            13432,
+            13525,
+            13556,
+            13649,
+            13680,
+            13773
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG1_NEG_P2",
+      "entity": 13870,
+      "group": "A02_LEG1_NEG",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000067587,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -8.512301974406e-13,
+        0.26637320000008546
+      ],
+      "translationMagnitude": 0.26637320000008546,
+      "vertexResidual": 6.010462656690031e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000004273,
+      "outerLowerArea": 16187.268495471166,
+      "outerUpperArea": 16187.268495468194,
+      "outerSymmetricDifferenceArea": 49.323931612867455,
+      "netFaceAreaDifference": -2.975866664201021e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755350415,
+          "faces": [
+            13872,
+            13943,
+            14036,
+            14067,
+            14160,
+            14191,
+            14284,
+            14315,
+            14408,
+            14439
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000450077,
+          "faces": [
+            13912,
+            13974,
+            14005,
+            14098,
+            14129,
+            14222,
+            14253,
+            14346,
+            14377,
+            14470
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG1_POS_P1",
+      "entity": 14567,
+      "group": "A02_LEG1_POS",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.0000000000718074,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.0605739337042905e-13,
+        0.2663732000001286
+      ],
+      "translationMagnitude": 0.2663732000001286,
+      "vertexResidual": 6.073195526208362e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331866000000643,
+      "outerLowerArea": 16187.268495469521,
+      "outerUpperArea": 16187.268495467391,
+      "outerSymmetricDifferenceArea": 49.32393161339132,
+      "netFaceAreaDifference": -2.1354935597628355e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475536905,
+          "faces": [
+            14569,
+            14640,
+            14733,
+            14764,
+            14857,
+            14888,
+            14981,
+            15012,
+            15105,
+            15136
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000047818,
+          "faces": [
+            14609,
+            14671,
+            14702,
+            14795,
+            14826,
+            14919,
+            14950,
+            15043,
+            15074,
+            15167
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG1_POS_P2",
+      "entity": 15264,
+      "group": "A02_LEG1_POS",
+      "normal": [
+        -0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000062784,
+      "outerVertices": 20,
+      "outerTranslation": [
+        1.2654766123887384e-12,
+        0.26637319999975245
+      ],
+      "translationMagnitude": 0.26637319999975245,
+      "vertexResidual": 6.504810497101348e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999987623,
+      "outerLowerArea": 16187.268495470504,
+      "outerUpperArea": 16187.26849546952,
+      "outerSymmetricDifferenceArea": 49.32393161442451,
+      "netFaceAreaDifference": -9.877112461254e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475532921,
+          "faces": [
+            15266,
+            15337,
+            15430,
+            15461,
+            15554,
+            15585,
+            15678,
+            15709,
+            15802,
+            15833
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000041809,
+          "faces": [
+            15306,
+            15368,
+            15399,
+            15492,
+            15523,
+            15616,
+            15647,
+            15740,
+            15771,
+            15864
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG2_NEG_P1",
+      "entity": 15961,
+      "group": "A02_LEG2_NEG",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000006082,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.0961010704922955e-13,
+        0.26637319999998477
+      ],
+      "translationMagnitude": 0.26637319999998477,
+      "vertexResidual": 4.761548137210803e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999999238,
+      "outerLowerArea": 16187.268495469647,
+      "outerUpperArea": 16187.268495470042,
+      "outerSymmetricDifferenceArea": 49.32393161331129,
+      "netFaceAreaDifference": 3.8744474295526743e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755078864,
+          "faces": [
+            15963,
+            16034,
+            16127,
+            16158,
+            16251,
+            16282,
+            16375,
+            16406,
+            16499,
+            16530
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000040493,
+          "faces": [
+            16003,
+            16065,
+            16096,
+            16189,
+            16220,
+            16313,
+            16344,
+            16437,
+            16468,
+            16561
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG2_NEG_P2",
+      "entity": 16658,
+      "group": "A02_LEG2_NEG",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000006736,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -1.4495071809506043e-13,
+        0.2663732000000375
+      ],
+      "translationMagnitude": 0.2663732000000375,
+      "vertexResidual": 4.808527548911912e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000001875,
+      "outerLowerArea": 16187.268495470042,
+      "outerUpperArea": 16187.268495469361,
+      "outerSymmetricDifferenceArea": 49.32393161336586,
+      "netFaceAreaDifference": -6.857590051367879e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475508175,
+          "faces": [
+            16660,
+            16731,
+            16824,
+            16855,
+            16948,
+            16979,
+            17072,
+            17103,
+            17196,
+            17227
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000004485,
+          "faces": [
+            16700,
+            16762,
+            16793,
+            16886,
+            16917,
+            17010,
+            17041,
+            17134,
+            17165,
+            17258
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG2_POS_P1",
+      "entity": 17355,
+      "group": "A02_LEG2_POS",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000010971,
+      "outerVertices": 20,
+      "outerTranslation": [
+        8.519407401763602e-13,
+        0.2663732000000544
+      ],
+      "translationMagnitude": 0.2663732000000544,
+      "vertexResidual": 7.929475403840914e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331866000000272,
+      "outerLowerArea": 16187.268495468106,
+      "outerUpperArea": 16187.268495468565,
+      "outerSymmetricDifferenceArea": 49.32393161415894,
+      "netFaceAreaDifference": 4.638422979041934e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755100448,
+          "faces": [
+            17357,
+            17428,
+            17521,
+            17552,
+            17645,
+            17676,
+            17769,
+            17800,
+            17893,
+            17924
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000007305,
+          "faces": [
+            17397,
+            17459,
+            17490,
+            17583,
+            17614,
+            17707,
+            17738,
+            17831,
+            17862,
+            17955
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG2_POS_P2",
+      "entity": 18052,
+      "group": "A02_LEG2_POS",
+      "normal": [
+        -0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000008868,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -1.5546675058430993e-12,
+        0.26637319999994935
+      ],
+      "translationMagnitude": 0.26637319999994935,
+      "vertexResidual": 5.525837328252221e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999997468,
+      "outerLowerArea": 16187.268495469134,
+      "outerUpperArea": 16187.268495468117,
+      "outerSymmetricDifferenceArea": 49.323931612234446,
+      "netFaceAreaDifference": -1.025910023599863e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755091164,
+          "faces": [
+            18054,
+            18125,
+            18218,
+            18249,
+            18342,
+            18373,
+            18466,
+            18497,
+            18590,
+            18621
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000059045,
+          "faces": [
+            18094,
+            18156,
+            18187,
+            18280,
+            18311,
+            18404,
+            18435,
+            18528,
+            18559,
+            18652
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG3_NEG_P1",
+      "entity": 18749,
+      "group": "A02_LEG3_NEG",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000010999,
+      "outerVertices": 20,
+      "outerTranslation": [
+        8.505196547048399e-13,
+        0.26637320000005377
+      ],
+      "translationMagnitude": 0.26637320000005377,
+      "vertexResidual": 7.91385159939018e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000002688,
+      "outerLowerArea": 16187.26849546885,
+      "outerUpperArea": 16187.268495468392,
+      "outerSymmetricDifferenceArea": 49.32393161417349,
+      "netFaceAreaDifference": -4.69299266114831e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755100573,
+          "faces": [
+            18751,
+            18822,
+            18915,
+            18946,
+            19039,
+            19070,
+            19163,
+            19194,
+            19287,
+            19318
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000007324,
+          "faces": [
+            18791,
+            18853,
+            18884,
+            18977,
+            19008,
+            19101,
+            19132,
+            19225,
+            19256,
+            19349
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG3_NEG_P2",
+      "entity": 19446,
+      "group": "A02_LEG3_NEG",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000008839,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -1.5546675058430993e-12,
+        0.2663731999999451
+      ],
+      "translationMagnitude": 0.2663731999999451,
+      "vertexResidual": 5.525991069617767e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999997254,
+      "outerLowerArea": 16187.26849546839,
+      "outerUpperArea": 16187.268495468848,
+      "outerSymmetricDifferenceArea": 49.323931612219894,
+      "netFaceAreaDifference": 4.5838532969355583e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755091035,
+          "faces": [
+            19448,
+            19519,
+            19612,
+            19643,
+            19736,
+            19767,
+            19860,
+            19891,
+            19984,
+            20015
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000058856,
+          "faces": [
+            19488,
+            19550,
+            19581,
+            19674,
+            19705,
+            19798,
+            19829,
+            19922,
+            19953,
+            20046
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG3_POS_P1",
+      "entity": 20143,
+      "group": "A02_LEG3_POS",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.00000000000604,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.0747847884194925e-13,
+        0.26637319999999026
+      ],
+      "translationMagnitude": 0.26637319999999026,
+      "vertexResidual": 4.749117653106676e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999999513,
+      "outerLowerArea": 16187.268495469758,
+      "outerUpperArea": 16187.268495469358,
+      "outerSymmetricDifferenceArea": 49.323931613300374,
+      "netFaceAreaDifference": -4.019966581836343e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755078677,
+          "faces": [
+            20145,
+            20216,
+            20309,
+            20340,
+            20433,
+            20464,
+            20557,
+            20588,
+            20681,
+            20712
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000004021,
+          "faces": [
+            20185,
+            20247,
+            20278,
+            20371,
+            20402,
+            20495,
+            20526,
+            20619,
+            20650,
+            20743
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG3_POS_P2",
+      "entity": 20840,
+      "group": "A02_LEG3_POS",
+      "normal": [
+        0.7055440850306698,
+        -0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000006764,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -1.3997691894473973e-13,
+        0.26637320000003906
+      ],
+      "translationMagnitude": 0.26637320000003906,
+      "vertexResidual": 4.811848568170825e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000001953,
+      "outerLowerArea": 16187.268495469647,
+      "outerUpperArea": 16187.268495469762,
+      "outerSymmetricDifferenceArea": 49.32393161337677,
+      "netFaceAreaDifference": 1.127773430198431e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755081876,
+          "faces": [
+            20842,
+            20913,
+            21006,
+            21037,
+            21130,
+            21161,
+            21254,
+            21285,
+            21378,
+            21409
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000004504,
+          "faces": [
+            20882,
+            20944,
+            20975,
+            21068,
+            21099,
+            21192,
+            21223,
+            21316,
+            21347,
+            21440
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG4_NEG_P1",
+      "entity": 21537,
+      "group": "A02_LEG4_NEG",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000063466,
+      "outerVertices": 20,
+      "outerTranslation": [
+        3.3274716315645493e-12,
+        0.26637319999989517
+      ],
+      "translationMagnitude": 0.26637319999989517,
+      "vertexResidual": 6.709737298784e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999994759,
+      "outerLowerArea": 16187.268495470214,
+      "outerUpperArea": 16187.26849546952,
+      "outerSymmetricDifferenceArea": 49.323931616090704,
+      "netFaceAreaDifference": -7.003109203651547e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.01766052475533222,
+          "faces": [
+            21539,
+            21610,
+            21703,
+            21734,
+            21827,
+            21858,
+            21951,
+            21982,
+            22075,
+            22106
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000042263,
+          "faces": [
+            21579,
+            21641,
+            21672,
+            21765,
+            21796,
+            21889,
+            21920,
+            22013,
+            22044,
+            22137
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG4_NEG_P2",
+      "entity": 22234,
+      "group": "A02_LEG4_NEG",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000067587,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -2.2609469851886387e-12,
+        0.2663731999999852
+      ],
+      "translationMagnitude": 0.2663731999999852,
+      "vertexResidual": 6.1499834711271e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.1331865999999926,
+      "outerLowerArea": 16187.268495469518,
+      "outerUpperArea": 16187.268495467673,
+      "outerSymmetricDifferenceArea": 49.32393161172149,
+      "netFaceAreaDifference": -1.8535502022132277e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755350415,
+          "faces": [
+            22236,
+            22307,
+            22400,
+            22431,
+            22524,
+            22555,
+            22648,
+            22679,
+            22772,
+            22803
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.26637320000450077,
+          "faces": [
+            22276,
+            22338,
+            22369,
+            22462,
+            22493,
+            22586,
+            22617,
+            22710,
+            22741,
+            22834
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG4_POS_P1",
+      "entity": 22931,
+      "group": "A02_LEG4_POS",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000067573,
+      "outerVertices": 20,
+      "outerTranslation": [
+        -1.2668976978602587e-12,
+        0.2663732000000567
+      ],
+      "translationMagnitude": 0.2663732000000567,
+      "vertexResidual": 6.039758086179573e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318660000002835,
+      "outerLowerArea": 16187.268495471175,
+      "outerUpperArea": 16187.26849546819,
+      "outerSymmetricDifferenceArea": 49.3239316125364,
+      "netFaceAreaDifference": -2.9831426218152046e-9,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755350352,
+          "faces": [
+            22933,
+            23004,
+            23097,
+            23128,
+            23221,
+            23252,
+            23345,
+            23376,
+            23469,
+            23500
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000044998,
+          "faces": [
+            22973,
+            23035,
+            23066,
+            23159,
+            23190,
+            23283,
+            23314,
+            23407,
+            23438,
+            23531
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A02_LEG4_POS_P2",
+      "entity": 23628,
+      "group": "A02_LEG4_POS",
+      "normal": [
+        0.7055440850306698,
+        0.7055440850306698,
+        -0.06644612973281264
+      ],
+      "thickness": 4.000000000061377,
+      "outerVertices": 20,
+      "outerTranslation": [
+        2.680167199287098e-12,
+        0.26637319999984643
+      ],
+      "translationMagnitude": 0.26637319999984643,
+      "vertexResidual": 6.435179871685697e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.13318659999992322,
+      "outerLowerArea": 16187.268495471018,
+      "outerUpperArea": 16187.268495471168,
+      "outerSymmetricDifferenceArea": 49.3239316155632,
+      "netFaceAreaDifference": 1.4370016288012266e-10,
+      "slopes": [
+        {
+          "angle": 0.25296673939536174,
+          "fullThicknessEquivalentOffset": 0.017660524755322995,
+          "faces": [
+            23630,
+            23701,
+            23794,
+            23825,
+            23918,
+            23949,
+            24042,
+            24073,
+            24166,
+            24197
+          ]
+        },
+        {
+          "angle": 3.8098898135636032,
+          "fullThicknessEquivalentOffset": 0.2663732000040872,
+          "faces": [
+            23670,
+            23732,
+            23763,
+            23856,
+            23887,
+            23980,
+            24011,
+            24104,
+            24135,
+            24228
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG1_HIGH_P1",
+      "entity": 24325,
+      "group": "A03_LEG1_HIGH",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0,
+        0.37670859207499596
+      ],
+      "translationMagnitude": 0.37670859207499596,
+      "vertexResidual": 7.499600940263917e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429603749798,
+      "outerLowerArea": 1177.5914653796613,
+      "outerUpperArea": 1177.5914653804741,
+      "outerSymmetricDifferenceArea": 36.97067023473119,
+      "netFaceAreaDifference": 8.128608897095546e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            24327,
+            24367,
+            24398,
+            24429,
+            24460,
+            24491,
+            24522,
+            24553
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG1_LOW_P1",
+      "entity": 24626,
+      "group": "A03_LEG1_LOW",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0,
+        0.37670859208750684
+      ],
+      "translationMagnitude": 0.37670859208750684,
+      "vertexResidual": 8.750689062253514e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604375342,
+      "outerLowerArea": 1177.5914653816042,
+      "outerUpperArea": 1177.5914653800146,
+      "outerSymmetricDifferenceArea": 36.97067023706313,
+      "netFaceAreaDifference": -1.589341991348192e-9,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            24628,
+            24668,
+            24699,
+            24730,
+            24761,
+            24792,
+            24823,
+            24854
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG1_MID_P1",
+      "entity": 24927,
+      "group": "A03_LEG1_MID",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0,
+        0.37670859209999463
+      ],
+      "translationMagnitude": 0.37670859209999463,
+      "vertexResidual": 2.1316282072803006e-14,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604999732,
+      "outerLowerArea": 1177.5914653820628,
+      "outerUpperArea": 1177.5914653820632,
+      "outerSymmetricDifferenceArea": 36.970670238650655,
+      "netFaceAreaDifference": 4.547473508864641e-13,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            24929,
+            24969,
+            25000,
+            25031,
+            25062,
+            25093,
+            25124,
+            25155
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG2_HIGH_P1",
+      "entity": 25228,
+      "group": "A03_LEG2_HIGH",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        -0.37670859209123897,
+        0
+      ],
+      "translationMagnitude": 0.37670859209123897,
+      "vertexResidual": 8.762768288761436e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604561948,
+      "outerLowerArea": 1177.5914653808586,
+      "outerUpperArea": 1177.5914653810178,
+      "outerSymmetricDifferenceArea": 36.970670237833474,
+      "netFaceAreaDifference": 1.5938894648570567e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            25230,
+            25270,
+            25301,
+            25332,
+            25363,
+            25394,
+            25425,
+            25456
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG2_LOW_P1",
+      "entity": 25529,
+      "group": "A03_LEG2_LOW",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        -0.37670859209125496,
+        0
+      ],
+      "translationMagnitude": 0.37670859209125496,
+      "vertexResidual": 8.732570222491631e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604562748,
+      "outerLowerArea": 1177.5914653810178,
+      "outerUpperArea": 1177.5914653810526,
+      "outerSymmetricDifferenceArea": 36.970670237722516,
+      "netFaceAreaDifference": 3.4788172342814505e-11,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            25531,
+            25571,
+            25602,
+            25633,
+            25664,
+            25695,
+            25726,
+            25757
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG2_MID_P1",
+      "entity": 25830,
+      "group": "A03_LEG2_MID",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        -0.3767085920912514,
+        0
+      ],
+      "translationMagnitude": 0.3767085920912514,
+      "vertexResidual": 8.764544645600836e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.1883542960456257,
+      "outerLowerArea": 1177.591465380859,
+      "outerUpperArea": 1177.5914653810178,
+      "outerSymmetricDifferenceArea": 36.97067023783529,
+      "netFaceAreaDifference": 1.5938894648570567e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            25832,
+            25872,
+            25903,
+            25934,
+            25965,
+            25996,
+            26027,
+            26058
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG3_HIGH_P1",
+      "entity": 26131,
+      "group": "A03_LEG3_HIGH",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0,
+        -0.37670859209123897
+      ],
+      "translationMagnitude": 0.37670859209123897,
+      "vertexResidual": 8.762768288761436e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604561948,
+      "outerLowerArea": 1177.5914653808109,
+      "outerUpperArea": 1177.5914653809705,
+      "outerSymmetricDifferenceArea": 36.970670237831655,
+      "netFaceAreaDifference": 1.5938894648570567e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            26133,
+            26173,
+            26204,
+            26235,
+            26266,
+            26297,
+            26328,
+            26359
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG3_LOW_P1",
+      "entity": 26432,
+      "group": "A03_LEG3_LOW",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0,
+        -0.37670859209125496
+      ],
+      "translationMagnitude": 0.37670859209125496,
+      "vertexResidual": 8.732570222491631e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604562748,
+      "outerLowerArea": 1177.59146538097,
+      "outerUpperArea": 1177.591465381005,
+      "outerSymmetricDifferenceArea": 36.97067023772024,
+      "netFaceAreaDifference": 3.501554601825774e-11,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            26434,
+            26474,
+            26505,
+            26536,
+            26567,
+            26598,
+            26629,
+            26660
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG3_MID_P1",
+      "entity": 26733,
+      "group": "A03_LEG3_MID",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0,
+        -0.3767085920912514
+      ],
+      "translationMagnitude": 0.3767085920912514,
+      "vertexResidual": 8.764544645600836e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.1883542960456257,
+      "outerLowerArea": 1177.5914653808109,
+      "outerUpperArea": 1177.5914653809702,
+      "outerSymmetricDifferenceArea": 36.970670237832564,
+      "netFaceAreaDifference": 1.5916157281026244e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            26735,
+            26775,
+            26806,
+            26837,
+            26868,
+            26899,
+            26930,
+            26961
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG4_HIGH_P1",
+      "entity": 27034,
+      "group": "A03_LEG4_HIGH",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0.37670859207499596,
+        0
+      ],
+      "translationMagnitude": 0.37670859207499596,
+      "vertexResidual": 7.499600940263917e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429603749798,
+      "outerLowerArea": 1177.5914653796133,
+      "outerUpperArea": 1177.5914653804261,
+      "outerSymmetricDifferenceArea": 36.97067023472755,
+      "netFaceAreaDifference": 8.130882633849978e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            27036,
+            27076,
+            27107,
+            27138,
+            27169,
+            27200,
+            27231,
+            27262
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG4_LOW_P1",
+      "entity": 27335,
+      "group": "A03_LEG4_LOW",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0.37670859208750684,
+        0
+      ],
+      "translationMagnitude": 0.37670859208750684,
+      "vertexResidual": 8.750689062253514e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604375342,
+      "outerLowerArea": 1177.5914653815564,
+      "outerUpperArea": 1177.5914653799673,
+      "outerSymmetricDifferenceArea": 36.9706702370604,
+      "netFaceAreaDifference": -1.589341991348192e-9,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            27337,
+            27377,
+            27408,
+            27439,
+            27470,
+            27501,
+            27532,
+            27563
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A03_LEG4_MID_P1",
+      "entity": 27636,
+      "group": "A03_LEG4_MID",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 8,
+      "outerTranslation": [
+        0.37670859209999463,
+        0
+      ],
+      "translationMagnitude": 0.37670859209999463,
+      "vertexResidual": 2.1316282072803006e-14,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604999732,
+      "outerLowerArea": 1177.591465382015,
+      "outerUpperArea": 1177.5914653820155,
+      "outerSymmetricDifferenceArea": 36.97067023864793,
+      "netFaceAreaDifference": 4.547473508864641e-13,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            27638,
+            27678,
+            27709,
+            27740,
+            27771,
+            27802,
+            27833,
+            27864
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG1_P1",
+      "entity": 27937,
+      "group": "A04_LEG1",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        0,
+        0.37670859207501195
+      ],
+      "translationMagnitude": 0.37670859207501195,
+      "vertexResidual": 7.501199661419378e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429603750597,
+      "outerLowerArea": 1153.5914653798413,
+      "outerUpperArea": 1153.5914653822435,
+      "outerSymmetricDifferenceArea": 36.04708679959094,
+      "netFaceAreaDifference": 2.4022028810577467e-9,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            27939,
+            27979,
+            28010,
+            28041
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG1_P2",
+      "entity": 28106,
+      "group": "A04_LEG1",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        0,
+        0.37670859209999463
+      ],
+      "translationMagnitude": 0.37670859209999463,
+      "vertexResidual": 2.1316282072803006e-14,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604999732,
+      "outerLowerArea": 1153.5914653822433,
+      "outerUpperArea": 1153.5914653822426,
+      "outerSymmetricDifferenceArea": 36.0470868019911,
+      "netFaceAreaDifference": -6.821210263296962e-13,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            28108,
+            28148,
+            28179,
+            28210
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG2_P1",
+      "entity": 28275,
+      "group": "A04_LEG2",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        -0.3767085920924842,
+        0
+      ],
+      "translationMagnitude": 0.3767085920924842,
+      "vertexResidual": 7.503331289626658e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.1883542960462421,
+      "outerLowerArea": 1153.5914653808018,
+      "outerUpperArea": 1153.5914653810419,
+      "outerSymmetricDifferenceArea": 36.04708680127669,
+      "netFaceAreaDifference": 2.4010660126805305e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            28277,
+            28317,
+            28348,
+            28379
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG2_P2",
+      "entity": 28444,
+      "group": "A04_LEG2",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        -0.37670859209501373,
+        0
+      ],
+      "translationMagnitude": 0.37670859209501373,
+      "vertexResidual": 5.002220859751105e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604750686,
+      "outerLowerArea": 1153.591465381042,
+      "outerUpperArea": 1153.5914653810419,
+      "outerSymmetricDifferenceArea": 36.04708680151225,
+      "netFaceAreaDifference": -2.2737367544323206e-13,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            28446,
+            28486,
+            28517,
+            28548
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG3_P1",
+      "entity": 28613,
+      "group": "A04_LEG3",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        0,
+        -0.3767085920924842
+      ],
+      "translationMagnitude": 0.3767085920924842,
+      "vertexResidual": 7.503331289626658e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.1883542960462421,
+      "outerLowerArea": 1153.5914653808018,
+      "outerUpperArea": 1153.5914653810419,
+      "outerSymmetricDifferenceArea": 36.047086801277146,
+      "netFaceAreaDifference": 2.4010660126805305e-10,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            28615,
+            28655,
+            28686,
+            28717
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG3_P2",
+      "entity": 28782,
+      "group": "A04_LEG3",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        0,
+        -0.37670859209501373
+      ],
+      "translationMagnitude": 0.37670859209501373,
+      "vertexResidual": 5.002220859751105e-12,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604750686,
+      "outerLowerArea": 1153.591465381042,
+      "outerUpperArea": 1153.5914653810419,
+      "outerSymmetricDifferenceArea": 36.04708680151225,
+      "netFaceAreaDifference": -2.2737367544323206e-13,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            28784,
+            28824,
+            28855,
+            28886
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG4_P1",
+      "entity": 28951,
+      "group": "A04_LEG4",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        0.37670859207501195,
+        0
+      ],
+      "translationMagnitude": 0.37670859207501195,
+      "vertexResidual": 7.501199661419378e-11,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429603750597,
+      "outerLowerArea": 1153.5914653798413,
+      "outerUpperArea": 1153.5914653822435,
+      "outerSymmetricDifferenceArea": 36.04708679959094,
+      "netFaceAreaDifference": 2.4019755073823035e-9,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            28953,
+            28993,
+            29024,
+            29055
+          ]
+        }
+      ],
+      "pockets": []
+    },
+    {
+      "id": "A04_LEG4_P2",
+      "entity": 29120,
+      "group": "A04_LEG4",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "thickness": 4,
+      "outerVertices": 4,
+      "outerTranslation": [
+        0.37670859209999463,
+        0
+      ],
+      "translationMagnitude": 0.37670859209999463,
+      "vertexResidual": 2.1316282072803006e-14,
+      "midPlaneMaxCorrespondingVertexShift": 0.18835429604999732,
+      "outerLowerArea": 1153.5914653822433,
+      "outerUpperArea": 1153.5914653822426,
+      "outerSymmetricDifferenceArea": 36.047086801990645,
+      "netFaceAreaDifference": -6.821210263296962e-13,
+      "slopes": [
+        {
+          "angle": 3.8098898135634522,
+          "fullThicknessEquivalentOffset": 0.2663731999999893,
+          "faces": [
+            29122,
+            29162,
+            29193,
+            29224
+          ]
+        }
+      ],
+      "pockets": []
+    }
+  ],
+  "classes": [
+    {
+      "class": 1,
+      "representative": "A01_LEG1_NEG_P1",
+      "ids": [
+        "A01_LEG1_NEG_P1",
+        "A01_LEG1_NEG_P2",
+        "A01_LEG1_POS_P1",
+        "A01_LEG2_NEG_P1",
+        "A01_LEG2_NEG_P2",
+        "A01_LEG2_POS_P1",
+        "A01_LEG3_NEG_P1",
+        "A01_LEG3_NEG_P2",
+        "A01_LEG3_POS_P1",
+        "A01_LEG4_NEG_P1",
+        "A01_LEG4_NEG_P2",
+        "A01_LEG4_POS_P1"
+      ],
+      "mirrorClasses": []
+    },
+    {
+      "class": 2,
+      "representative": "A01_LEG1_POS_P2",
+      "ids": [
+        "A01_LEG1_POS_P2",
+        "A01_LEG2_POS_P2",
+        "A01_LEG3_POS_P2",
+        "A01_LEG4_POS_P2"
+      ],
+      "mirrorClasses": []
+    },
+    {
+      "class": 3,
+      "representative": "A02_LEG1_NEG_P1",
+      "ids": [
+        "A02_LEG1_NEG_P1",
+        "A02_LEG1_NEG_P2",
+        "A02_LEG1_POS_P1",
+        "A02_LEG1_POS_P2",
+        "A02_LEG2_NEG_P1",
+        "A02_LEG2_NEG_P2",
+        "A02_LEG2_POS_P1",
+        "A02_LEG2_POS_P2",
+        "A02_LEG3_NEG_P1",
+        "A02_LEG3_NEG_P2",
+        "A02_LEG3_POS_P1",
+        "A02_LEG3_POS_P2",
+        "A02_LEG4_NEG_P1",
+        "A02_LEG4_NEG_P2",
+        "A02_LEG4_POS_P1",
+        "A02_LEG4_POS_P2"
+      ],
+      "mirrorClasses": []
+    },
+    {
+      "class": 4,
+      "representative": "A03_LEG1_HIGH_P1",
+      "ids": [
+        "A03_LEG1_HIGH_P1",
+        "A03_LEG1_LOW_P1",
+        "A03_LEG1_MID_P1",
+        "A03_LEG2_HIGH_P1",
+        "A03_LEG2_LOW_P1",
+        "A03_LEG2_MID_P1",
+        "A03_LEG3_HIGH_P1",
+        "A03_LEG3_LOW_P1",
+        "A03_LEG3_MID_P1",
+        "A03_LEG4_HIGH_P1",
+        "A03_LEG4_LOW_P1",
+        "A03_LEG4_MID_P1"
+      ],
+      "mirrorClasses": []
+    },
+    {
+      "class": 5,
+      "representative": "A04_LEG1_P1",
+      "ids": [
+        "A04_LEG1_P1",
+        "A04_LEG1_P2",
+        "A04_LEG2_P1",
+        "A04_LEG2_P2",
+        "A04_LEG3_P1",
+        "A04_LEG3_P2",
+        "A04_LEG4_P1",
+        "A04_LEG4_P2"
+      ],
+      "mirrorClasses": [
+        5
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "interface": "upper-1-leg-1",
+      "rail": "B01_SIDE1_1_P1",
+      "wall": "A01_LEG1_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-1-leg-1",
+      "rail": "E01_SIDE1_END1_P1",
+      "wall": "A01_LEG1_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-1-leg-1",
+      "rail": "C01_SIDE1_1_P1",
+      "wall": "A01_LEG1_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-1-leg-1",
+      "rail": "C01_SIDE1_1_P2",
+      "wall": "A01_LEG1_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-1-leg-1",
+      "rail": "C01_SIDE1_2_P1",
+      "wall": "A01_LEG1_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-1-leg-1",
+      "rail": "C01_SIDE1_2_P2",
+      "wall": "A01_LEG1_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "upper-1-leg-2",
+      "rail": "B01_SIDE1_1_P1",
+      "wall": "A02_LEG2_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-1-leg-2",
+      "rail": "E01_SIDE1_END2_P1",
+      "wall": "A02_LEG2_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-1-leg-2",
+      "rail": "C01_SIDE1_1_P1",
+      "wall": "A02_LEG2_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-1-leg-2",
+      "rail": "C01_SIDE1_1_P2",
+      "wall": "A02_LEG2_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-1-leg-2",
+      "rail": "C01_SIDE1_2_P1",
+      "wall": "A02_LEG2_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-1-leg-2",
+      "rail": "C01_SIDE1_2_P2",
+      "wall": "A02_LEG2_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "upper-2-leg-2",
+      "rail": "B01_SIDE2_1_P1",
+      "wall": "A01_LEG2_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-2-leg-2",
+      "rail": "E01_SIDE2_END1_P1",
+      "wall": "A01_LEG2_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-2-leg-2",
+      "rail": "C01_SIDE2_1_P1",
+      "wall": "A01_LEG2_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-2-leg-2",
+      "rail": "C01_SIDE2_1_P2",
+      "wall": "A01_LEG2_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-2-leg-2",
+      "rail": "C01_SIDE2_2_P1",
+      "wall": "A01_LEG2_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-2-leg-2",
+      "rail": "C01_SIDE2_2_P2",
+      "wall": "A01_LEG2_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "upper-2-leg-3",
+      "rail": "B01_SIDE2_1_P1",
+      "wall": "A02_LEG3_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-2-leg-3",
+      "rail": "E01_SIDE2_END2_P1",
+      "wall": "A02_LEG3_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-2-leg-3",
+      "rail": "C01_SIDE2_1_P1",
+      "wall": "A02_LEG3_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-2-leg-3",
+      "rail": "C01_SIDE2_1_P2",
+      "wall": "A02_LEG3_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-2-leg-3",
+      "rail": "C01_SIDE2_2_P1",
+      "wall": "A02_LEG3_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-2-leg-3",
+      "rail": "C01_SIDE2_2_P2",
+      "wall": "A02_LEG3_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "upper-3-leg-3",
+      "rail": "B01_SIDE3_1_P1",
+      "wall": "A01_LEG3_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-3-leg-3",
+      "rail": "E01_SIDE3_END1_P1",
+      "wall": "A01_LEG3_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-3-leg-3",
+      "rail": "C01_SIDE3_1_P1",
+      "wall": "A01_LEG3_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-3-leg-3",
+      "rail": "C01_SIDE3_1_P2",
+      "wall": "A01_LEG3_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-3-leg-3",
+      "rail": "C01_SIDE3_2_P1",
+      "wall": "A01_LEG3_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-3-leg-3",
+      "rail": "C01_SIDE3_2_P2",
+      "wall": "A01_LEG3_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "upper-3-leg-4",
+      "rail": "B01_SIDE3_1_P1",
+      "wall": "A02_LEG4_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-3-leg-4",
+      "rail": "E01_SIDE3_END2_P1",
+      "wall": "A02_LEG4_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-3-leg-4",
+      "rail": "C01_SIDE3_1_P1",
+      "wall": "A02_LEG4_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-3-leg-4",
+      "rail": "C01_SIDE3_1_P2",
+      "wall": "A02_LEG4_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-3-leg-4",
+      "rail": "C01_SIDE3_2_P1",
+      "wall": "A02_LEG4_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-3-leg-4",
+      "rail": "C01_SIDE3_2_P2",
+      "wall": "A02_LEG4_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "upper-4-leg-4",
+      "rail": "B01_SIDE4_1_P1",
+      "wall": "A01_LEG4_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-4-leg-4",
+      "rail": "E01_SIDE4_END1_P1",
+      "wall": "A01_LEG4_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-4-leg-4",
+      "rail": "C01_SIDE4_1_P1",
+      "wall": "A01_LEG4_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-4-leg-4",
+      "rail": "C01_SIDE4_1_P2",
+      "wall": "A01_LEG4_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-4-leg-4",
+      "rail": "C01_SIDE4_2_P1",
+      "wall": "A01_LEG4_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-4-leg-4",
+      "rail": "C01_SIDE4_2_P2",
+      "wall": "A01_LEG4_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "upper-4-leg-1",
+      "rail": "B01_SIDE4_1_P1",
+      "wall": "A02_LEG1_POS_P1",
+      "area": 243.341781955064
+    },
+    {
+      "interface": "upper-4-leg-1",
+      "rail": "E01_SIDE4_END2_P1",
+      "wall": "A02_LEG1_POS_P1",
+      "area": 198.7271843145325
+    },
+    {
+      "interface": "lower-4-leg-1",
+      "rail": "C01_SIDE4_1_P1",
+      "wall": "A02_LEG1_POS_P1",
+      "area": 243.34178195506428
+    },
+    {
+      "interface": "lower-4-leg-1",
+      "rail": "C01_SIDE4_1_P2",
+      "wall": "A02_LEG1_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-4-leg-1",
+      "rail": "C01_SIDE4_2_P1",
+      "wall": "A02_LEG1_POS_P1",
+      "area": 243.34178195506416
+    },
+    {
+      "interface": "lower-4-leg-1",
+      "rail": "C01_SIDE4_2_P2",
+      "wall": "A02_LEG1_POS_P1",
+      "area": 243.34178195506416
+    }
+  ],
+  "controls": [
+    {
+      "name": "translated square overlap",
+      "pass": true
+    },
+    {
+      "name": "disjoint squares",
+      "pass": true
+    },
+    {
+      "name": "cyclic reversed translation",
+      "pass": true
+    }
+  ],
+  "eps": 0.000001
+}
