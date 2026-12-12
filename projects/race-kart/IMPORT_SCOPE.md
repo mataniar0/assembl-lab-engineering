@@ -1,0 +1,3 @@
+# Import scope
+
+This is a partial import of `race-kart-project.zip` (131 files, SHA-256 `46990058a41c0e545fb700d65803e323cf674df32b3fdff1da12cf3694531e1b`). The current BASE-09A STEP and QA JSON and historical BASE-02 through BASE-09 STEP files and available QA JSONs are byte-verified against their original Git blob IDs. Binary GLB, PNG, JPG and ZIP files, plus the original R01–R22 archive, are not yet imported: the connected upload interface does not directly consume local binary files. The original archive remains available separately. No manufacturing or occupant-use approval is implied. No original engineering project files are intentionally modified.
