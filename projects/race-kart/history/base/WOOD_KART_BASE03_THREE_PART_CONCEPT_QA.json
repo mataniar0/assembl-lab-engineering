@@ -1,0 +1,67 @@
+{
+  "status": "STATIC_DISPLAY_ONLY / DESIGN_ONLY / NO_CUT",
+  "source": "new concept, not exact scooter CAD",
+  "part_bounds_xyz_mm": {
+    "B01_FRONT": [
+      340.00000020000004,
+      80.0000002,
+      20.00000020000001
+    ],
+    "B02_REAR": [
+      340.0000002,
+      80.00000020000002,
+      20.000000200000017
+    ],
+    "B03_BRIDGE": [
+      300.00000020000016,
+      20.000000200000112,
+      60.000000200000116
+    ]
+  },
+  "solid_count": 3,
+  "intersections_mm3": {
+    "B01_FRONT-B02_REAR": 0.0,
+    "B01_FRONT-B03_BRIDGE": 0.0,
+    "B02_REAR-B03_BRIDGE": 0.0
+  },
+  "sampled_translation_intersections_mm3": {
+    "rear_x": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bridge_z": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "step_readback_solids": 3,
+  "glb_readback_geometries": 3,
+  "limitations": [
+    "zero nominal clearance",
+    "no kerf compensation",
+    "stock outer edges retained",
+    "no strength or occupant verification"
+  ]
+}
