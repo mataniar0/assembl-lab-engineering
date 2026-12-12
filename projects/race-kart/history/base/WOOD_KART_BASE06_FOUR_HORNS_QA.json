@@ -1,0 +1,186 @@
+{
+  "status": "STATIC_DISPLAY_ONLY / DESIGN_ONLY / NO_CUT",
+  "source": "BASE05",
+  "valid_solids": 10,
+  "neutral_overlaps": [],
+  "sampled_angles": [
+    {
+      "angle": -21,
+      "overlaps": [
+        [
+          4,
+          0,
+          30.073752507688496
+        ],
+        [
+          9,
+          0,
+          30.073752507968678
+        ]
+      ],
+      "horn_gap_mm": {
+        "H02 rear left": 0.0,
+        "H03 rear right": 20.499000000319,
+        "H04 front left": 20.49900000032366,
+        "H05 front right": 0.0
+      }
+    },
+    {
+      "angle": -20,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 3.907985046680551e-13,
+        "H03 rear right": 20.521208599535832,
+        "H04 front left": 20.521208599540515,
+        "H05 front right": 4.298783551348606e-12
+      }
+    },
+    {
+      "angle": -19.9,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 0.09964256560662932,
+        "H03 rear right": 20.522415578384937,
+        "H04 front left": 20.52241557838964,
+        "H05 front right": 0.09964256560193974
+      }
+    },
+    {
+      "angle": -18,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 1.9692989468434092,
+        "H03 rear right": 20.5103186093355,
+        "H04 front left": 20.51031860934026,
+        "H05 front right": 1.9692989468386628
+      }
+    },
+    {
+      "angle": -15,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 4.826639934918084,
+        "H03 rear right": 20.355782641064508,
+        "H04 front left": 20.355782641069325,
+        "H05 front right": 4.82663993491326
+      }
+    },
+    {
+      "angle": -10,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 9.312122072865819,
+        "H03 rear right": 19.731012732876714,
+        "H04 front left": 19.731012732881638,
+        "H05 front right": 9.312122072860895
+      }
+    },
+    {
+      "angle": -5,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 13.422309186365638,
+        "H03 rear right": 18.651653751220167,
+        "H04 front left": 18.651653751225133,
+        "H05 front right": 13.422309186360671
+      }
+    },
+    {
+      "angle": 0,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 17.125920269684997,
+        "H03 rear right": 17.12592026968,
+        "H04 front left": 17.125920269684997,
+        "H05 front right": 17.12592026968
+      }
+    },
+    {
+      "angle": 5,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 18.65165375122514,
+        "H03 rear right": 13.422309186360664,
+        "H04 front left": 13.422309186365645,
+        "H05 front right": 18.65165375122016
+      }
+    },
+    {
+      "angle": 10,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 19.73101273288163,
+        "H03 rear right": 9.312122072860902,
+        "H04 front left": 9.312122072865812,
+        "H05 front right": 19.73101273287672
+      }
+    },
+    {
+      "angle": 15,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 20.355782641069325,
+        "H03 rear right": 4.82663993491326,
+        "H04 front left": 4.826639934918077,
+        "H05 front right": 20.355782641064508
+      }
+    },
+    {
+      "angle": 18,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 20.510318609340246,
+        "H03 rear right": 1.9692989468386628,
+        "H04 front left": 1.9692989468434092,
+        "H05 front right": 20.510318609335513
+      }
+    },
+    {
+      "angle": 19.9,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 20.52241557838964,
+        "H03 rear right": 0.09964256560193263,
+        "H04 front left": 0.09964256560662932,
+        "H05 front right": 20.522415578384937
+      }
+    },
+    {
+      "angle": 20,
+      "overlaps": [],
+      "horn_gap_mm": {
+        "H02 rear left": 20.521208599540522,
+        "H03 rear right": 4.298783551348606e-12,
+        "H04 front left": 3.9105679848651714e-13,
+        "H05 front right": 20.521208599535825
+      }
+    },
+    {
+      "angle": 21,
+      "overlaps": [
+        [
+          5,
+          0,
+          30.07375250796846
+        ],
+        [
+          8,
+          0,
+          30.073752507689424
+        ]
+      ],
+      "horn_gap_mm": {
+        "H02 rear left": 20.49900000032366,
+        "H03 rear right": 0.0,
+        "H04 front left": 0.0,
+        "H05 front right": 20.499000000319
+      }
+    }
+  ],
+  "notes": [
+    "Original eight solids unchanged",
+    "Two fins mirrored about pivot transverse plane x=80 mm",
+    "No mechanical attachment or load verification",
+    "Bearing and pivot envelopes only"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "status": "STATIC_DISPLAY_ONLY / DESIGN_ONLY / NO_CUT",
+  "source": "WOOD_KART_BASE07_RECESSED_HORNS.step",
+  "changed_parts": [
+    0,
+    4,
+    5,
+    8,
+    9
+  ],
+  "unchanged_parts": [
+    1,
+    2,
+    3,
+    6,
+    7
+  ],
+  "valid": 10,
+  "neutral_overlap": [],
+  "step_reimport_valid": 10,
+  "glb_geometries": 10,
+  "mouth_radius_mm": 4,
+  "horn_upper_radius_mm": 5,
+  "horn_outer_radius_mm": 1.5,
+  "removed_volume_mm3": {
+    "0": 549.380701702903,
+    "4": 112.54179293000198,
+    "5": 112.54179292809567,
+    "8": 112.54179293000198,
+    "9": 112.54179292809567
+  },
+  "angles": [
+    {
+      "angle_deg": -21,
+      "intersections": [
+        [
+          4,
+          0,
+          26.822049
+        ],
+        [
+          9,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_spine_gap_mm": 0.0
+    },
+    {
+      "angle_deg": -20,
+      "intersections": [],
+      "horn_spine_gap_mm": 1.4566126083082054e-13
+    },
+    {
+      "angle_deg": -19.9,
+      "intersections": [],
+      "horn_spine_gap_mm": 0.09420802328110867
+    },
+    {
+      "angle_deg": -15,
+      "intersections": [],
+      "horn_spine_gap_mm": 4.587237793077453
+    },
+    {
+      "angle_deg": -10,
+      "intersections": [],
+      "horn_spine_gap_mm": 8.705595155400749
+    },
+    {
+      "angle_deg": -5,
+      "intersections": [],
+      "horn_spine_gap_mm": 7.780920458841284
+    },
+    {
+      "angle_deg": 0,
+      "intersections": [],
+      "horn_spine_gap_mm": 8.165525060596437
+    },
+    {
+      "angle_deg": 5,
+      "intersections": [],
+      "horn_spine_gap_mm": 7.780920458841284
+    },
+    {
+      "angle_deg": 10,
+      "intersections": [],
+      "horn_spine_gap_mm": 8.705595155400745
+    },
+    {
+      "angle_deg": 15,
+      "intersections": [],
+      "horn_spine_gap_mm": 4.587237793077453
+    },
+    {
+      "angle_deg": 19.9,
+      "intersections": [],
+      "horn_spine_gap_mm": 0.09420802328110867
+    },
+    {
+      "angle_deg": 20,
+      "intersections": [],
+      "horn_spine_gap_mm": 1.3855583347321954e-13
+    },
+    {
+      "angle_deg": 21,
+      "intersections": [
+        [
+          5,
+          0,
+          26.822049
+        ],
+        [
+          8,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_spine_gap_mm": 0.0
+    }
+  ],
+  "limitations": [
+    "sampled geometry only",
+    "no structural verification",
+    "no joinery modifications",
+    "bearing hardware placeholder"
+  ]
+}

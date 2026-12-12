@@ -1,0 +1,107 @@
+{
+  "status": "STATIC_DISPLAY_ONLY / DESIGN_ONLY / NO_CUT",
+  "source": "BASE08_STYLING_REVIEW.step and BASE03_THREE_PART_CONCEPT.step",
+  "pivot_old_x_mm": 80,
+  "pivot_new_x_mm": 170,
+  "nose_taper_length_mm": 95,
+  "nose_to_pivot_mm": 170,
+  "valid_solids": 10,
+  "neutral_overlaps": [],
+  "angle_study": [
+    {
+      "deg": -21,
+      "intersections": [
+        [
+          4,
+          0,
+          26.822049
+        ],
+        [
+          9,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_gap_mm": 0.0
+    },
+    {
+      "deg": -20,
+      "intersections": [],
+      "horn_gap_mm": 1.4566126083082054e-13
+    },
+    {
+      "deg": -19.9,
+      "intersections": [],
+      "horn_gap_mm": 0.09420802328110867
+    },
+    {
+      "deg": -15,
+      "intersections": [],
+      "horn_gap_mm": 4.587237793077453
+    },
+    {
+      "deg": -10,
+      "intersections": [],
+      "horn_gap_mm": 8.705595155400756
+    },
+    {
+      "deg": -5,
+      "intersections": [],
+      "horn_gap_mm": 7.780920458841267
+    },
+    {
+      "deg": 0,
+      "intersections": [],
+      "horn_gap_mm": 8.165525060596439
+    },
+    {
+      "deg": 5,
+      "intersections": [],
+      "horn_gap_mm": 7.780920458841273
+    },
+    {
+      "deg": 10,
+      "intersections": [],
+      "horn_gap_mm": 8.705595155400756
+    },
+    {
+      "deg": 15,
+      "intersections": [],
+      "horn_gap_mm": 4.587237793077453
+    },
+    {
+      "deg": 19.9,
+      "intersections": [],
+      "horn_gap_mm": 0.09420802328110156
+    },
+    {
+      "deg": 20,
+      "intersections": [],
+      "horn_gap_mm": 1.3855583347321954e-13
+    },
+    {
+      "deg": 21,
+      "intersections": [
+        [
+          5,
+          0,
+          26.822049
+        ],
+        [
+          8,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_gap_mm": 0.0
+    }
+  ],
+  "step_readback_valid": 10,
+  "glb_geometries": 10,
+  "limitations": [
+    "nominal sampled geometry only",
+    "horn joints not designed",
+    "bearing and pivot placeholders",
+    "no structural or use verification"
+  ]
+}
