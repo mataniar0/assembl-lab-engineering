@@ -1,0 +1,178 @@
+{
+  "status": "STATIC_DISPLAY_ONLY / DESIGN_ONLY / NO_CUT",
+  "source": "WOOD_KART_BASE09_RACING_NOSE.step",
+  "reference": "1000297102.jpg, option A silhouette (not dimensioned)",
+  "nose_length_mm": 170.0,
+  "tip_radius_mm": 18.0,
+  "tangent_point_mm": [
+    15.4427828445975,
+    17.8174251905295
+  ],
+  "modified_parts": [
+    "B01"
+  ],
+  "unchanged_parts": 9,
+  "neutral_overlaps": [],
+  "angle_study": [
+    {
+      "deg": -21,
+      "overlaps": [
+        [
+          4,
+          0,
+          26.822049
+        ],
+        [
+          9,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_gaps_mm": {
+        "4": 0.0,
+        "5": 11.97921946,
+        "8": 12.06906968,
+        "9": 0.0
+      }
+    },
+    {
+      "deg": -20,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 0.0,
+        "5": 11.94564866,
+        "8": 12.16216188,
+        "9": 0.0
+      }
+    },
+    {
+      "deg": -19.9,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 0.09420802,
+        "5": 11.9414211,
+        "8": 12.17085685,
+        "9": 0.09420802
+      }
+    },
+    {
+      "deg": -15,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 4.58723779,
+        "5": 11.54082056,
+        "8": 12.40334649,
+        "9": 4.58723779
+      }
+    },
+    {
+      "deg": -10,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 8.70559516,
+        "5": 10.7437357,
+        "8": 12.24879777,
+        "9": 8.90040497
+      }
+    },
+    {
+      "deg": -5,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 7.78092046,
+        "5": 9.56046036,
+        "8": 11.69969195,
+        "9": 9.47733112
+      }
+    },
+    {
+      "deg": 0,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 8.16552506,
+        "5": 8.16552506,
+        "8": 10.76020804,
+        "9": 10.76020804
+      }
+    },
+    {
+      "deg": 5,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 9.56046036,
+        "5": 7.78092046,
+        "8": 9.47733112,
+        "9": 11.69969195
+      }
+    },
+    {
+      "deg": 10,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 10.7437357,
+        "5": 8.70559516,
+        "8": 8.90040497,
+        "9": 12.24879777
+      }
+    },
+    {
+      "deg": 15,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 11.54082056,
+        "5": 4.58723779,
+        "8": 4.58723779,
+        "9": 12.40334649
+      }
+    },
+    {
+      "deg": 19.9,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 11.9414211,
+        "5": 0.09420802,
+        "8": 0.09420802,
+        "9": 12.17085685
+      }
+    },
+    {
+      "deg": 20,
+      "overlaps": [],
+      "horn_gaps_mm": {
+        "4": 11.94564866,
+        "5": 0.0,
+        "8": 0.0,
+        "9": 12.16216188
+      }
+    },
+    {
+      "deg": 21,
+      "overlaps": [
+        [
+          5,
+          0,
+          26.822049
+        ],
+        [
+          8,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_gaps_mm": {
+        "4": 11.97921946,
+        "5": 0.0,
+        "8": 0.0,
+        "9": 12.06906968
+      }
+    }
+  ],
+  "step_readback_solids": 10,
+  "glb_geometry_count": 10,
+  "limitations": [
+    "Nominal sampled geometry only",
+    "No strength, fastening, clearance tolerance or physical use verification",
+    "Preserved original provisional bearing and horn joints",
+    "Functional recesses interrupt the nominal taper locally"
+  ]
+}
