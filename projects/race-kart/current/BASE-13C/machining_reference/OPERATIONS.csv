@@ -1,0 +1,19 @@
+﻿part,operation,face,world_x,world_y,world_z,axis,diameter,depth,local_u,local_v,notes
+B02,BLIND_DRILL,BOTTOM,550.0,-25.0,0.0,Z,6,8,230.0,15.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+B02,BLIND_DRILL,BOTTOM,550.0,25.0,0.0,Z,6,8,230.0,65.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+R01,BLIND_DRILL,TOP,540.0,-115.0,0.0,Z,6,8,55.0,30.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+R01,BLIND_DRILL,TOP,560.0,-115.0,0.0,Z,6,8,55.0,50.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+R01,BLIND_DRILL,TOP,550.0,-25.0,0.0,Z,6,8,145.0,40.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+R01,BLIND_DRILL,TOP,540.0,115.0,0.0,Z,6,8,285.0,30.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+R01,BLIND_DRILL,TOP,550.0,25.0,0.0,Z,6,8,195.0,40.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+R01,BLIND_DRILL,TOP,560.0,115.0,0.0,Z,6,8,285.0,50.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+T01,BLIND_DRILL,BOTTOM,560.0,115.0,0.0,Z,6,8,90.0,0.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+T01,BLIND_DRILL,BOTTOM,540.0,115.0,0.0,Z,6,8,70.0,0.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+T02,BLIND_DRILL,BOTTOM,560.0,-115.0,0.0,Z,6,8,90.0,0.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+T02,BLIND_DRILL,BOTTOM,540.0,-115.0,0.0,Z,6,8,70.0,0.0,"CAD nominal; drill from assembled bottom/top indicated; T01/T02 edge drill, NOT face profile."
+S01,EDGE_REBATE,TOP,510.0,-115.0,80,Z,,9,0.0,33.0,local extent 20.000 x 14.000 mm; edge-open; NOT through-cut
+S01,EDGE_REBATE,TOP,575.0,-115.0,80,Z,,9,0.0,98.0,local extent 20.000 x 14.000 mm; edge-open; NOT through-cut
+S01,EDGE_REBATE,TOP,640.0,-115.0,80,Z,,9,0.0,163.0,local extent 20.000 x 14.000 mm; edge-open; NOT through-cut
+S01,EDGE_REBATE,TOP,510.0,115.0,80,Z,,9,230.0,33.0,local extent 20.000 x 14.000 mm; edge-open; NOT through-cut
+S01,EDGE_REBATE,TOP,575.0,115.0,80,Z,,9,230.0,98.0,local extent 20.000 x 14.000 mm; edge-open; NOT through-cut
+S01,EDGE_REBATE,TOP,640.0,115.0,80,Z,,9,230.0,163.0,local extent 20.000 x 14.000 mm; edge-open; NOT through-cut
