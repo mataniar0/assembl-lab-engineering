@@ -1,0 +1,253 @@
+{
+  "status": "DESIGN_ONLY / NO_CUT / NO_OCCUPANT_USE / HOLD_JOINERY",
+  "source": "RACE_KART_BASE13B2_TRAPEZOID_FINGERS.step",
+  "source_sha256": "6fbabe5631a490fd8d082e8fe2e511000d85dd1d76843802c7bb1f4824f0ab72",
+  "solids": 32,
+  "unchanged_solids": 29,
+  "modified_original_parts": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "removed_dowels": 6,
+  "preserved_dowels": 6,
+  "new_tabs": [
+    {
+      "side": "S02",
+      "x_mm": [
+        503,
+        517
+      ],
+      "y_mm": [
+        -125,
+        -105
+      ],
+      "z_mm": [
+        71,
+        80
+      ],
+      "size_mm": [
+        14,
+        20,
+        9
+      ],
+      "nominal_remaining_seat_depth_mm": 11
+    },
+    {
+      "side": "S02",
+      "x_mm": [
+        568,
+        582
+      ],
+      "y_mm": [
+        -125,
+        -105
+      ],
+      "z_mm": [
+        71,
+        80
+      ],
+      "size_mm": [
+        14,
+        20,
+        9
+      ],
+      "nominal_remaining_seat_depth_mm": 11
+    },
+    {
+      "side": "S02",
+      "x_mm": [
+        633,
+        647
+      ],
+      "y_mm": [
+        -125,
+        -105
+      ],
+      "z_mm": [
+        71,
+        80
+      ],
+      "size_mm": [
+        14,
+        20,
+        9
+      ],
+      "nominal_remaining_seat_depth_mm": 11
+    },
+    {
+      "side": "S03",
+      "x_mm": [
+        503,
+        517
+      ],
+      "y_mm": [
+        105,
+        125
+      ],
+      "z_mm": [
+        71,
+        80
+      ],
+      "size_mm": [
+        14,
+        20,
+        9
+      ],
+      "nominal_remaining_seat_depth_mm": 11
+    },
+    {
+      "side": "S03",
+      "x_mm": [
+        568,
+        582
+      ],
+      "y_mm": [
+        105,
+        125
+      ],
+      "z_mm": [
+        71,
+        80
+      ],
+      "size_mm": [
+        14,
+        20,
+        9
+      ],
+      "nominal_remaining_seat_depth_mm": 11
+    },
+    {
+      "side": "S03",
+      "x_mm": [
+        633,
+        647
+      ],
+      "y_mm": [
+        105,
+        125
+      ],
+      "z_mm": [
+        71,
+        80
+      ],
+      "size_mm": [
+        14,
+        20,
+        9
+      ],
+      "nominal_remaining_seat_depth_mm": 11
+    }
+  ],
+  "all_pair_bbox_checks": 496,
+  "boolean_checks": 50,
+  "clashes": [],
+  "seat_back_subassembly_vertical_insertion_sampled_mm": [
+    [
+      40,
+      0
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      15,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "second_side_lateral_insertion_sampled_mm": [
+    [
+      40,
+      0
+    ],
+    [
+      30,
+      0
+    ],
+    [
+      20,
+      0
+    ],
+    [
+      15,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "side_stock_envelopes_mm": [
+    [
+      180.0,
+      188.81055,
+      20.0
+    ],
+    [
+      180.0,
+      188.81055,
+      20.0
+    ]
+  ],
+  "step_readback": "PASS",
+  "limitations": [
+    "9 mm partial depth tabs; edge-open rebates require secondary machining; not a 2D through profile",
+    "nominal zero clearance, retention and glue not validated",
+    "full assembly and structural safety not validated; sampled paths only",
+    "stock nominal, no kerf compensation",
+    "nesting not updated"
+  ]
+}

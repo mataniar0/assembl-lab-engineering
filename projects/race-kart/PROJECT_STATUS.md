@@ -1,12 +1,5 @@
-# סטטוס — RACE KART
+# RACE KART — current status
 
-גרסה פעילה: BASE-09A. גרסאות קודמות בארכיון בלבד.
+2026-12-14: BASE-13B3 CAD and BASE-13C nominal SVG nesting review. 24/24 board parts, 14 boards, 58.686% net utilization per original QA. 38 SVG files: 24 part profiles and 14 board layouts. 18 secondary operations across B02, R01, S01, T01 and T02. Nominal 1 mm minimum sampled clearance, zero margins where stock is fully occupied. No kerf compensation. Six wood dowels and two pivot placeholders outside sheet nesting.
 
-חומר גלם: אורן 340×80×20 מ״מ בלבד, ללא מגבלת כמות.
-שני חלקי בסיס אורכיים עם חיבור אצבעות ושדרה מגשרת. קורת היגוי רוחבית, ארבע קרניים, מגרעות וחרטום מחודד ומעוגל. גלגלים וצירי גלגלים בפרויקט נפרד.
-
-משימה הבאה: BASE-10 — עיצוב הקורה האחורית הקבועה.
-
-חסמים: חוזק, חיבורי הקרניים, מפרט המיסב, סבולות ואימות פיזי לא הושלמו. אין אישור ייצור, חיתוך או נשיאת אדם.
-
-העבודה בתכנון בלבד, ללא Codex, תקציב תכנון $0.
+Next: BASE-14 focused review of profile-to-CAD agreement, joint fit, machining references, and assembly sequence. No manufacturing or occupant-use release.
