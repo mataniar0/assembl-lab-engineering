@@ -1,0 +1,333 @@
+{
+  "status": "STATIC_DISPLAY_ONLY / DESIGN_ONLY / NO_CUT",
+  "source": "WOOD_KART_BASE06_FOUR_HORNS.step",
+  "neutral_overlaps": [],
+  "valid_solids": 10,
+  "STEP_reimport_solids": 10,
+  "STEP_reimport_valid": 10,
+  "GLB_geometries": 10,
+  "horn_gap_neutral_mm": 8,
+  "recess_depth_mm": 8.575559935303144,
+  "remaining_width_mm": 62.84888012939371,
+  "notches": 4,
+  "notch_corner_radius_mm": 3,
+  "removed_volume_mm3": 32621.123506857955,
+  "angles": [
+    {
+      "angle": -22,
+      "overlaps": [
+        [
+          4,
+          0,
+          104.3607785
+        ],
+        [
+          9,
+          0,
+          104.3607785
+        ]
+      ],
+      "horn_min_gap_mm": 0.0
+    },
+    {
+      "angle": -21,
+      "overlaps": [
+        [
+          4,
+          0,
+          26.822049
+        ],
+        [
+          9,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_min_gap_mm": 0.0
+    },
+    {
+      "angle": -20.1,
+      "overlaps": [
+        [
+          4,
+          0,
+          0.2755625
+        ],
+        [
+          9,
+          0,
+          0.2755625
+        ]
+      ],
+      "horn_min_gap_mm": 0.0
+    },
+    {
+      "angle": -20,
+      "overlaps": [],
+      "horn_min_gap_mm": 0.0
+    },
+    {
+      "angle": -19.9,
+      "overlaps": [],
+      "horn_min_gap_mm": 0.09420802328125433
+    },
+    {
+      "angle": -19,
+      "overlaps": [],
+      "horn_min_gap_mm": 0.9377253857840913
+    },
+    {
+      "angle": -18,
+      "overlaps": [],
+      "horn_min_gap_mm": 1.8655929424726168
+    },
+    {
+      "angle": -17,
+      "overlaps": [],
+      "horn_min_gap_mm": 2.783320032619372
+    },
+    {
+      "angle": -16,
+      "overlaps": [],
+      "horn_min_gap_mm": 3.6906271076624932
+    },
+    {
+      "angle": -15,
+      "overlaps": [],
+      "horn_min_gap_mm": 4.587237793077598
+    },
+    {
+      "angle": -14,
+      "overlaps": [],
+      "horn_min_gap_mm": 5.472878972564267
+    },
+    {
+      "angle": -13,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.347280871239832
+    },
+    {
+      "angle": -12,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.2101771378154424
+    },
+    {
+      "angle": -11,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.55152226337413
+    },
+    {
+      "angle": -10,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.127379519634792
+    },
+    {
+      "angle": -9,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.78355263046965
+    },
+    {
+      "angle": -8,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.532846841020736
+    },
+    {
+      "angle": -7,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.386318221755356
+    },
+    {
+      "angle": -6,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.351226705819217
+    },
+    {
+      "angle": -5,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.429407804779546
+    },
+    {
+      "angle": -4,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.616824632453037
+    },
+    {
+      "angle": -3,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.904533754137502
+    },
+    {
+      "angle": -2,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.256577991781152
+    },
+    {
+      "angle": -1,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.622139252124115
+    },
+    {
+      "angle": 0,
+      "overlaps": [],
+      "horn_min_gap_mm": 8.0
+    },
+    {
+      "angle": 1,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.622139252124115
+    },
+    {
+      "angle": 2,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.256577991781152
+    },
+    {
+      "angle": 3,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.904533754137502
+    },
+    {
+      "angle": 4,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.616824632453037
+    },
+    {
+      "angle": 5,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.429407804779546
+    },
+    {
+      "angle": 6,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.351226705819217
+    },
+    {
+      "angle": 7,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.386318221755356
+    },
+    {
+      "angle": 8,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.532846841020736
+    },
+    {
+      "angle": 9,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.78355263046965
+    },
+    {
+      "angle": 10,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.127379519634792
+    },
+    {
+      "angle": 11,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.55152226337413
+    },
+    {
+      "angle": 12,
+      "overlaps": [],
+      "horn_min_gap_mm": 7.2101771378154424
+    },
+    {
+      "angle": 13,
+      "overlaps": [],
+      "horn_min_gap_mm": 6.347280871239832
+    },
+    {
+      "angle": 14,
+      "overlaps": [],
+      "horn_min_gap_mm": 5.472878972564267
+    },
+    {
+      "angle": 15,
+      "overlaps": [],
+      "horn_min_gap_mm": 4.587237793077598
+    },
+    {
+      "angle": 16,
+      "overlaps": [],
+      "horn_min_gap_mm": 3.6906271076624932
+    },
+    {
+      "angle": 17,
+      "overlaps": [],
+      "horn_min_gap_mm": 2.783320032619372
+    },
+    {
+      "angle": 18,
+      "overlaps": [],
+      "horn_min_gap_mm": 1.8655929424726168
+    },
+    {
+      "angle": 19,
+      "overlaps": [],
+      "horn_min_gap_mm": 0.9377253857840913
+    },
+    {
+      "angle": 19.9,
+      "overlaps": [],
+      "horn_min_gap_mm": 0.09420802328125433
+    },
+    {
+      "angle": 20,
+      "overlaps": [],
+      "horn_min_gap_mm": 0.0
+    },
+    {
+      "angle": 20.1,
+      "overlaps": [
+        [
+          5,
+          0,
+          0.2755625
+        ],
+        [
+          8,
+          0,
+          0.2755625
+        ]
+      ],
+      "horn_min_gap_mm": 0.0
+    },
+    {
+      "angle": 21,
+      "overlaps": [
+        [
+          5,
+          0,
+          26.822049
+        ],
+        [
+          8,
+          0,
+          26.822049
+        ]
+      ],
+      "horn_min_gap_mm": 0.0
+    },
+    {
+      "angle": 22,
+      "overlaps": [
+        [
+          5,
+          0,
+          104.3607785
+        ],
+        [
+          8,
+          0,
+          104.3607785
+        ]
+      ],
+      "horn_min_gap_mm": 0.0
+    }
+  ],
+  "notes": [
+    "Sampled static interference checks, not continuous proof or structural assessment",
+    "Bearing and pivot are placeholders; horns not mechanically joined",
+    "No wheels, no occupancy"
+  ]
+}

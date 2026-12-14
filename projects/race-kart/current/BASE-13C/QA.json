@@ -1,0 +1,112 @@
+{
+  "status": "DESIGN_ONLY / NO_CUT / NO_OCCUPANT_USE / HOLD_JOINERY",
+  "source": "RACE_KART_BASE13B3_SEAT_SIDE_FINGERS.step",
+  "source_sha256": "92cc0b9c14049afd25df151c56838c21f9e2dd422043ed845645272a1ae69ffc",
+  "valid_source_solids": 32,
+  "wood_parts": 24,
+  "excluded_hardware_and_pins": 8,
+  "boards": 14,
+  "boards_A": 12,
+  "boards_B": 2,
+  "profile_area_mm2": 259346.05378253016,
+  "stock_area_mm2": 440400,
+  "minimum_sampled_pair_clearance_mm": 1.0,
+  "checked_pairs": [
+    {
+      "board": "A06",
+      "a": "B04",
+      "b": "H02",
+      "distance_mm": 5.7480230682835405
+    },
+    {
+      "board": "A07",
+      "a": "B05",
+      "b": "H03",
+      "distance_mm": 1.0
+    },
+    {
+      "board": "A08",
+      "a": "H04",
+      "b": "H05",
+      "distance_mm": 104.0
+    },
+    {
+      "board": "A08",
+      "a": "H04",
+      "b": "R02",
+      "distance_mm": 2.7343501785947883
+    },
+    {
+      "board": "A08",
+      "a": "H05",
+      "b": "R02",
+      "distance_mm": 6.996256527963222
+    },
+    {
+      "board": "A09",
+      "a": "R03",
+      "b": "R04",
+      "distance_mm": 104.0
+    },
+    {
+      "board": "A09",
+      "a": "R03",
+      "b": "R05",
+      "distance_mm": 3.0
+    },
+    {
+      "board": "A09",
+      "a": "R04",
+      "b": "R05",
+      "distance_mm": 6.082762530298219
+    },
+    {
+      "board": "A10",
+      "a": "BR01",
+      "b": "BR02",
+      "distance_mm": 7.005805978851799
+    },
+    {
+      "board": "A11",
+      "a": "BR03",
+      "b": "BR04",
+      "distance_mm": 10.858854375102485
+    },
+    {
+      "board": "A12",
+      "a": "T01",
+      "b": "T02",
+      "distance_mm": 3.6878177842816133
+    },
+    {
+      "board": "B02",
+      "a": "S02",
+      "b": "S03",
+      "distance_mm": 68.22306038811688
+    }
+  ],
+  "svg_files": 38,
+  "dxf_files": 38,
+  "svg_curve_fallbacks": [],
+  "cad_extrusion_subset_check_relative_tolerance": 2e-05,
+  "secondary_ops": 18,
+  "secondary_parts": [
+    "B02",
+    "R01",
+    "S01",
+    "T01",
+    "T02"
+  ],
+  "limitations": [
+    "nominal, no kerf/clearance compensation",
+    "grain parallel to long stock axis assumed, only 0/180 rotations",
+    "stock full-edge components have zero nominal trim; side panels less than 1 mm trim due to 188.81 mm height",
+    "no cutting approval, no full assembly or strength validation",
+    "machining drawings not toolpaths",
+    "pins and pivot hardware excluded from sheet nesting",
+    "nesting feasible, not proven optimal",
+    "CAD curve sampling deflection 0.002 mm for packing checks, SVG analytic paths where supported"
+  ],
+  "profile_utilization_pct": 58.88874972355362,
+  "net_material_utilization_pct": 58.686270885536494
+}
